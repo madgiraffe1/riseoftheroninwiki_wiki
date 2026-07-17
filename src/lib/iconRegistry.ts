@@ -14,6 +14,7 @@ export const iconRegistry: Record<string, LucideIcon> = {
   Download: LucideIcons.Download,
   BookOpen: LucideIcons.BookOpen,
   Users: LucideIcons.Users,
+  User: LucideIcons.User,
   ClipboardCheck: LucideIcons.ClipboardCheck,
   Keyboard: LucideIcons.Keyboard,
   Shield: LucideIcons.Shield,
@@ -27,8 +28,17 @@ export const iconRegistry: Record<string, LucideIcon> = {
   Star: LucideIcons.Star,
   Gamepad2: LucideIcons.Gamepad2,
   TrendingUp: LucideIcons.TrendingUp,
+  Palette: LucideIcons.Palette,
+  Swords: LucideIcons.Swords,
+  Target: LucideIcons.Target,
+  ScrollText: LucideIcons.ScrollText,
+  Map: LucideIcons.Map,
+  Monitor: LucideIcons.Monitor,
+  ShieldCheck: LucideIcons.ShieldCheck,
+  GitBranch: LucideIcons.GitBranch,
+  Youtube: LucideIcons.Youtube,
 
-  // 游戏主题图标（My Wood Farm）
+  // 游戏主题图标
   Ticket: LucideIcons.Ticket,
   Axe: LucideIcons.Axe,
   Coins: LucideIcons.Coins,

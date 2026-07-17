@@ -13,7 +13,12 @@ import { useMessages } from "next-intl";
 import { VideoFeature } from "@/components/home/VideoFeature";
 import { LatestGuidesAccordion } from "@/components/home/LatestGuidesAccordion";
 import { NativeBannerAd, AdBanner } from "@/components/ads";
-import { getPreferredMobileBannerSelection } from "@/components/ads/mobileAdConfigs";
+import { DismissibleStickyBanner } from "@/components/ads/DismissibleStickyBanner";
+import {
+  getBannerAdKey,
+  getBannerInvokeSrc,
+  getPreferredMobileBannerSelection,
+} from "@/components/ads/mobileAdConfigs";
 import { scrollToSection } from "@/lib/scrollToSection";
 import { DynamicIcon } from "@/components/ui/DynamicIcon";
 import type { ContentItemWithType } from "@/lib/getLatestArticles";
@@ -41,7 +46,7 @@ export default function HomePageClient({
 }: HomePageClientProps) {
   const t = useMessages() as any;
   const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://www.my-wood-farm.wiki";
+    process.env.NEXT_PUBLIC_SITE_URL || "https://riseoftheroninwiki.wiki";
 
   // Structured data
   const structuredData = {
@@ -51,25 +56,25 @@ export default function HomePageClient({
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
         url: siteUrl,
-        name: "My Wood Farm Wiki",
+        name: "Rise of the Ronin Wiki",
         description:
-          "My Wood Farm Wiki for Roblox covers codes, best axes, upgrade paths, rebirth, tree farming, cash strategies, and offline earnings.",
+          "Rise of the Ronin Wiki covers beginner guides, combat styles, weapons, story choices, characters, maps, platform details, and character code sharing.",
         image: {
           "@type": "ImageObject",
           url: `${siteUrl}/images/hero.webp`,
           width: 1920,
           height: 1080,
-          caption: "My Wood Farm - Idle Woodcutting Simulator",
+          caption: "Rise of the Ronin - Bakumatsu action RPG guide",
         },
       },
       {
         "@type": "Organization",
         "@id": `${siteUrl}/#organization`,
-        name: "My Wood Farm Wiki",
-        alternateName: "My Wood Farm",
+        name: "Rise of the Ronin Wiki",
+        alternateName: "Rise of the Ronin",
         url: siteUrl,
         description:
-          "Complete My Wood Farm Wiki resource hub for codes, axes, upgrades, rebirth, tree farming, and offline earnings",
+          "Independent Rise of the Ronin guide hub for combat, weapons, story routes, maps, platform information, and character code resources",
         logo: {
           "@type": "ImageObject",
           url: `${siteUrl}/android-chrome-512x512.png`,
@@ -81,40 +86,41 @@ export default function HomePageClient({
           url: `${siteUrl}/images/hero.webp`,
           width: 1920,
           height: 1080,
-          caption: "My Wood Farm Wiki - Idle Woodcutting Simulator",
+          caption: "Rise of the Ronin Wiki - guide hub",
         },
         sameAs: [
-          "https://www.roblox.com/games/79267089300389/My-Wood-Farm",
-          "https://www.roblox.com/communities/308844184/Did-I-Axe",
+          "https://teamninja-studio.com/ronin/us/",
+          "https://store.steampowered.com/app/1340990/Rise_of_the_Ronin/",
+          "https://store.playstation.com/en-us/product/UP9000-PPSA04539_00-RONINFULLGAME001",
         ],
       },
       {
         "@type": "VideoGame",
-        name: "My Wood Farm",
-        gamePlatform: ["Web", "Roblox"],
+        name: "Rise of the Ronin",
+        gamePlatform: ["PlayStation 5", "Windows PC"],
         applicationCategory: "Game",
-        genre: ["Simulation", "Idle", "Farming", "Incremental"],
+        genre: ["Action", "Adventure", "RPG"],
         numberOfPlayers: {
           minValue: 1,
           maxValue: 1,
         },
         offers: {
           "@type": "Offer",
-          price: "0",
+          price: "69.99",
           priceCurrency: "USD",
           availability: "https://schema.org/InStock",
-          url: "https://www.roblox.com/games/79267089300389/My-Wood-Farm",
+          url: "https://store.steampowered.com/app/1340990/Rise_of_the_Ronin/",
         },
       },
       {
         "@type": "VideoObject",
-        name: "My Wood Farm Gameplay - Rarest Axe Showcase",
+        name: "Rise of the Ronin - Steam Version Launch Trailer",
         description:
-          "My Wood Farm Roblox gameplay showcasing the rarest axe, chopping trees, wood farming and progression.",
-        uploadDate: "2026-03-12",
+          "Official KOEI TECMO AMERICA launch trailer for the Steam version of Rise of the Ronin.",
+        uploadDate: "2025-03-11",
         thumbnailUrl: `${siteUrl}/images/hero.webp`,
-        embedUrl: "https://www.youtube.com/embed/gleNyfWuQUw",
-        url: "https://www.youtube.com/watch?v=gleNyfWuQUw",
+        embedUrl: "https://www.youtube.com/embed/n3leIYz9IX4",
+        url: "https://www.youtube.com/watch?v=n3leIYz9IX4",
       },
     ],
   };
@@ -143,14 +149,16 @@ export default function HomePageClient({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
 
-      {/* 广告位 1: 顶部固定横幅 */}
-      <div className="sticky top-20 z-20 border-b border-border py-2">
-        <AdBanner type="banner-320x50" adKey={process.env.NEXT_PUBLIC_AD_MOBILE_320X50} />
-      </div>
-
       {/* Hero Section */}
       <section className="relative overflow-hidden px-4 pt-24 pb-14 md:pt-32 md:pb-20">
         <div className="container mx-auto max-w-6xl">
+          <DismissibleStickyBanner
+            adKey={getBannerAdKey("banner-320x50")}
+            invokeSrc={getBannerInvokeSrc("banner-320x50")}
+            sticky={false}
+            className="mb-8"
+          />
+
           <div className="scroll-reveal text-center mb-8">
             {/* Badge */}
             <div
@@ -176,7 +184,7 @@ export default function HomePageClient({
             {/* CTA Buttons */}
             <div className="mb-10 flex flex-col justify-center gap-3 sm:flex-row md:mb-12 md:gap-4">
               <button
-                onClick={() => scrollToSection("codes")}
+                onClick={() => scrollToSection("beginner-guide")}
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-[hsl(var(--nav-theme))]
                            px-6 py-3.5 font-semibold text-base text-white transition-colors
                            hover:bg-[hsl(var(--nav-theme)/0.9)] md:px-8 md:py-4 md:text-lg"
@@ -185,14 +193,14 @@ export default function HomePageClient({
                 {t.hero.getFreeCodesCTA}
               </button>
               <a
-                href="https://www.roblox.com/games/79267089300389/My-Wood-Farm"
+                href="https://store.steampowered.com/app/1340990/Rise_of_the_Ronin/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-lg border border-border
                            px-6 py-3.5 font-semibold text-base transition-colors hover:bg-white/10
                            md:px-8 md:py-4 md:text-lg"
               >
-                {t.hero.playOnRobloxCTA}
+                {t.hero.openStoreCTA}
                 <ArrowRight className="w-5 h-5" />
               </a>
             </div>
@@ -210,8 +218,8 @@ export default function HomePageClient({
         <div className="container mx-auto max-w-5xl scroll-reveal">
           <div className="relative overflow-hidden rounded-2xl">
             <VideoFeature
-              videoId="gleNyfWuQUw"
-              title="My Wood Farm Gameplay - Rarest Axe Showcase"
+              videoId="n3leIYz9IX4"
+              title="Rise of the Ronin - Steam Version Launch Trailer"
             />
           </div>
         </div>
@@ -500,10 +508,10 @@ export default function HomePageClient({
             <table className="w-full text-left text-sm">
               <thead className="bg-[hsl(var(--nav-theme)/0.1)]">
                 <tr>
-                  <th className="px-4 py-3 font-semibold">Target</th>
-                  <th className="px-4 py-3 font-semibold">Durability</th>
-                  <th className="px-4 py-3 font-semibold">Wood Yield</th>
-                  <th className="px-4 py-3 font-semibold">Selling Value</th>
+                  <th className="px-4 py-3 font-semibold">Focus</th>
+                  <th className="px-4 py-3 font-semibold">Role</th>
+                  <th className="px-4 py-3 font-semibold">Official Evidence</th>
+                  <th className="px-4 py-3 font-semibold">Player Question</th>
                   <th className="px-4 py-3 font-semibold">Best Stage</th>
                 </tr>
               </thead>
@@ -549,9 +557,9 @@ export default function HomePageClient({
                   {row.target}
                 </span>
                 <dl className="space-y-2 text-sm">
-                  <DetailRow label="Durability" value={row.durability} />
-                  <DetailRow label="Wood Yield" value={row.wood_yield} />
-                  <DetailRow label="Selling Value" value={row.selling_value} />
+                  <DetailRow label="Role" value={row.durability} />
+                  <DetailRow label="Official Evidence" value={row.wood_yield} />
+                  <DetailRow label="Player Question" value={row.selling_value} />
                   <DetailRow label="Best Stage" value={row.recommended_progression} />
                 </dl>
                 <p className="mt-3 border-t border-border pt-3 text-xs text-muted-foreground">
@@ -735,22 +743,22 @@ export default function HomePageClient({
               <ul className="space-y-2 text-sm">
                 <li>
                   <a
-                    href="https://www.roblox.com/games/79267089300389/My-Wood-Farm"
+                    href="https://teamninja-studio.com/ronin/us/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-muted-foreground transition hover:text-[hsl(var(--nav-theme-light))]"
                   >
-                    {t.footer.robloxGame}
+                    {t.footer.officialSite}
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://www.roblox.com/communities/308844184/Did-I-Axe"
+                    href="https://store.steampowered.com/app/1340990/Rise_of_the_Ronin/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-muted-foreground transition hover:text-[hsl(var(--nav-theme-light))]"
                   >
-                    {t.footer.robloxGroup}
+                    {t.footer.steamPage}
                   </a>
                 </li>
               </ul>

@@ -34,13 +34,13 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     strong: (props) => <strong className="font-bold text-white" {...props} />,
     em: (props) => <em className="italic text-slate-200" {...props} />,
     code: (props) => (
-      <code className="px-1.5 py-0.5 rounded bg-slate-800 text-blue-400 text-sm font-mono" {...props} />
+      <code className="px-1.5 py-0.5 rounded bg-slate-800 text-[hsl(var(--nav-theme-light))] text-sm font-mono" {...props} />
     ),
     pre: (props) => (
       <pre className="bg-slate-900 border border-slate-800 rounded-lg p-4 overflow-x-auto mb-4" {...props} />
     ),
     blockquote: (props) => (
-      <blockquote className="border-l-4 border-blue-500 pl-4 py-2 my-4 text-slate-300 italic" {...props} />
+      <blockquote className="border-l-4 border-[hsl(var(--nav-theme))] pl-4 py-2 my-4 text-slate-300 italic" {...props} />
     ),
     table: (props) => (
       <div className="overflow-x-auto my-6">
@@ -57,7 +57,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
       <td className="px-4 py-3 text-center text-sm text-slate-300 border border-slate-700" {...props} />
     ),
     a: (props) => (
-      <a className="text-blue-400 hover:text-blue-300 underline underline-offset-2 transition-colors" {...props} />
+      <a className="text-[hsl(var(--nav-theme-light))] hover:text-[hsl(var(--nav-theme))] underline underline-offset-2 transition-colors" {...props} />
     ),
 
     ...components,

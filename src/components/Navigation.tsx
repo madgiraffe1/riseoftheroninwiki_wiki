@@ -96,10 +96,10 @@ export default function Navigation({ navPreviewData }: NavigationProps) {
 						className="flex items-center space-x-2 hover:opacity-80 transition"
 					>
 						<div className="w-10 h-10 bg-[hsl(var(--nav-theme))] rounded-lg flex items-center justify-center font-bold text-xl">
-							M
+							<img src="/images/logo.png" alt="Rise of the Ronin Wiki" className="h-9 w-9 rounded-md object-cover" />
 						</div>
-						<span className="font-bold text-lg hidden sm:inline">My Wood Farm</span>
-						<span className="font-bold text-lg sm:hidden">MWF</span>
+						<span className="font-bold text-lg hidden sm:inline">Rise of the Ronin</span>
+						<span className="font-bold text-lg sm:hidden">Ronin</span>
 					</Link>
 
 					{/* Desktop Navigation */}

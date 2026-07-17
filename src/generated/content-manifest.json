@@ -1,481 +1,487 @@
 {
   "en": {
-    "axes": [
+    "characters": [
       {
-        "slug": "my-wood-farm-axe-prices",
-        "file": "my-wood-farm-axe-prices"
+        "slug": "rise-of-the-ronin-character-creation",
+        "file": "rise-of-the-ronin-character-creation"
       },
       {
-        "slug": "my-wood-farm-axe-stats",
-        "file": "my-wood-farm-axe-stats"
+        "slug": "rise-of-the-ronin-matthew-perry",
+        "file": "rise-of-the-ronin-matthew-perry"
       },
       {
-        "slug": "my-wood-farm-axe-tier-list",
-        "file": "my-wood-farm-axe-tier-list"
+        "slug": "rise-of-the-ronin-romance-options",
+        "file": "rise-of-the-ronin-romance-options"
       },
       {
-        "slug": "my-wood-farm-axe-upgrades",
-        "file": "my-wood-farm-axe-upgrades"
+        "slug": "rise-of-the-ronin-ryoma-sakamoto",
+        "file": "rise-of-the-ronin-ryoma-sakamoto"
       },
       {
-        "slug": "my-wood-farm-fastest-axe",
-        "file": "my-wood-farm-fastest-axe"
-      },
-      {
-        "slug": "my-wood-farm-how-to-get-new-axes",
-        "file": "my-wood-farm-how-to-get-new-axes"
-      },
-      {
-        "slug": "my-wood-farm-rarest-axe",
-        "file": "my-wood-farm-rarest-axe"
+        "slug": "rise-of-the-ronin-voice-actors",
+        "file": "rise-of-the-ronin-voice-actors"
       }
     ],
     "codes": [
       {
-        "slug": "my-wood-farm-codes",
-        "file": "my-wood-farm-codes"
+        "slug": "rise-of-the-ronin-character-codes",
+        "file": "rise-of-the-ronin-character-codes"
+      }
+    ],
+    "combat": [
+      {
+        "slug": "rise-of-the-ronin-best-build",
+        "file": "rise-of-the-ronin-best-build"
+      },
+      {
+        "slug": "rise-of-the-ronin-combat-styles",
+        "file": "rise-of-the-ronin-combat-styles"
+      },
+      {
+        "slug": "rise-of-the-ronin-difficulty-settings",
+        "file": "rise-of-the-ronin-difficulty-settings"
+      },
+      {
+        "slug": "rise-of-the-ronin-katana-styles",
+        "file": "rise-of-the-ronin-katana-styles"
+      },
+      {
+        "slug": "rise-of-the-ronin-xp-farm",
+        "file": "rise-of-the-ronin-xp-farm"
       }
     ],
     "guide": [
       {
-        "slug": "my-wood-farm-beginner-guide",
-        "file": "my-wood-farm-beginner-guide"
+        "slug": "rise-of-the-ronin-guide",
+        "file": "rise-of-the-ronin-guide"
       },
       {
-        "slug": "my-wood-farm-controls",
-        "file": "my-wood-farm-controls"
+        "slug": "rise-of-the-ronin-things-i-wish-i-knew",
+        "file": "rise-of-the-ronin-things-i-wish-i-knew"
       },
       {
-        "slug": "my-wood-farm-guide",
-        "file": "my-wood-farm-guide"
+        "slug": "rise-of-the-ronin-tips-and-tricks",
+        "file": "rise-of-the-ronin-tips-and-tricks"
       },
       {
-        "slug": "my-wood-farm-how-to-play",
-        "file": "my-wood-farm-how-to-play"
+        "slug": "rise-of-the-ronin-trophy-guide",
+        "file": "rise-of-the-ronin-trophy-guide"
       },
       {
-        "slug": "my-wood-farm-noob-to-pro",
-        "file": "my-wood-farm-noob-to-pro"
-      },
-      {
-        "slug": "my-wood-farm-progression-guide",
-        "file": "my-wood-farm-progression-guide"
-      },
-      {
-        "slug": "my-wood-farm-tips-and-tricks",
-        "file": "my-wood-farm-tips-and-tricks"
+        "slug": "rise-of-the-ronin-walkthrough",
+        "file": "rise-of-the-ronin-walkthrough"
       }
     ],
-    "money": [
+    "map": [
       {
-        "slug": "my-wood-farm-best-wood-to-sell",
-        "file": "my-wood-farm-best-wood-to-sell"
+        "slug": "rise-of-the-ronin-edo-map",
+        "file": "rise-of-the-ronin-edo-map"
       },
       {
-        "slug": "my-wood-farm-how-to-make-money-fast",
-        "file": "my-wood-farm-how-to-make-money-fast"
+        "slug": "rise-of-the-ronin-interactive-map",
+        "file": "rise-of-the-ronin-interactive-map"
       },
       {
-        "slug": "my-wood-farm-money-guide",
-        "file": "my-wood-farm-money-guide"
+        "slug": "rise-of-the-ronin-kyoto-map",
+        "file": "rise-of-the-ronin-kyoto-map"
       },
       {
-        "slug": "my-wood-farm-selling-prices",
-        "file": "my-wood-farm-selling-prices"
+        "slug": "rise-of-the-ronin-map",
+        "file": "rise-of-the-ronin-map"
       },
       {
-        "slug": "my-wood-farm-wood-values",
-        "file": "my-wood-farm-wood-values"
+        "slug": "rise-of-the-ronin-yokohama-map",
+        "file": "rise-of-the-ronin-yokohama-map"
       }
     ],
-    "trees": [
+    "platforms": [
       {
-        "slug": "my-wood-farm-giant-tree",
-        "file": "my-wood-farm-giant-tree"
+        "slug": "rise-of-the-ronin-pc",
+        "file": "rise-of-the-ronin-pc"
       },
       {
-        "slug": "my-wood-farm-rare-trees",
-        "file": "my-wood-farm-rare-trees"
+        "slug": "rise-of-the-ronin-ps5",
+        "file": "rise-of-the-ronin-ps5"
       },
       {
-        "slug": "my-wood-farm-tree-durability",
-        "file": "my-wood-farm-tree-durability"
+        "slug": "rise-of-the-ronin-steam-deck",
+        "file": "rise-of-the-ronin-steam-deck"
       },
       {
-        "slug": "my-wood-farm-tree-locations",
-        "file": "my-wood-farm-tree-locations"
+        "slug": "rise-of-the-ronin-system-requirements",
+        "file": "rise-of-the-ronin-system-requirements"
       },
       {
-        "slug": "my-wood-farm-tree-types",
-        "file": "my-wood-farm-tree-types"
-      },
-      {
-        "slug": "my-wood-farm-wood-yields",
-        "file": "my-wood-farm-wood-yields"
+        "slug": "rise-of-the-ronin-xbox-series-x",
+        "file": "rise-of-the-ronin-xbox-series-x"
       }
     ],
-    "updates": [
+    "story": [
       {
-        "slug": "my-wood-farm-latest-update",
-        "file": "my-wood-farm-latest-update"
+        "slug": "rise-of-the-ronin-endings",
+        "file": "rise-of-the-ronin-endings"
       },
       {
-        "slug": "my-wood-farm-new-axes",
-        "file": "my-wood-farm-new-axes"
+        "slug": "rise-of-the-ronin-mission-list",
+        "file": "rise-of-the-ronin-mission-list"
       },
       {
-        "slug": "my-wood-farm-new-trees",
-        "file": "my-wood-farm-new-trees"
+        "slug": "rise-of-the-ronin-pro-or-anti-shogunate",
+        "file": "rise-of-the-ronin-pro-or-anti-shogunate"
       },
       {
-        "slug": "my-wood-farm-update-log",
-        "file": "my-wood-farm-update-log"
+        "slug": "rise-of-the-ronin-story",
+        "file": "rise-of-the-ronin-story"
+      },
+      {
+        "slug": "rise-of-the-ronin-which-faction-to-choose",
+        "file": "rise-of-the-ronin-which-faction-to-choose"
       }
     ],
-    "upgrades": [
+    "weapons": [
       {
-        "slug": "my-wood-farm-best-farm-layout",
-        "file": "my-wood-farm-best-farm-layout"
+        "slug": "rise-of-the-ronin-best-weapons",
+        "file": "rise-of-the-ronin-best-weapons"
       },
       {
-        "slug": "my-wood-farm-best-upgrades",
-        "file": "my-wood-farm-best-upgrades"
+        "slug": "rise-of-the-ronin-legendary-weapons",
+        "file": "rise-of-the-ronin-legendary-weapons"
       },
       {
-        "slug": "my-wood-farm-expansion-costs",
-        "file": "my-wood-farm-expansion-costs"
+        "slug": "rise-of-the-ronin-odachi",
+        "file": "rise-of-the-ronin-odachi"
       },
       {
-        "slug": "my-wood-farm-plot-expansion",
-        "file": "my-wood-farm-plot-expansion"
+        "slug": "rise-of-the-ronin-weapon-types",
+        "file": "rise-of-the-ronin-weapon-types"
       },
       {
-        "slug": "my-wood-farm-production-upgrades",
-        "file": "my-wood-farm-production-upgrades"
-      },
-      {
-        "slug": "my-wood-farm-upgrade-order",
-        "file": "my-wood-farm-upgrade-order"
+        "slug": "rise-of-the-ronin-weapons",
+        "file": "rise-of-the-ronin-weapons"
       }
     ]
   },
   "es": {
-    "axes": [
+    "characters": [
       {
-        "slug": "my-wood-farm-axe-prices",
-        "file": "my-wood-farm-axe-prices"
+        "slug": "rise-of-the-ronin-character-creation",
+        "file": "rise-of-the-ronin-character-creation"
       },
       {
-        "slug": "my-wood-farm-axe-stats",
-        "file": "my-wood-farm-axe-stats"
+        "slug": "rise-of-the-ronin-matthew-perry",
+        "file": "rise-of-the-ronin-matthew-perry"
       },
       {
-        "slug": "my-wood-farm-axe-tier-list",
-        "file": "my-wood-farm-axe-tier-list"
+        "slug": "rise-of-the-ronin-romance-options",
+        "file": "rise-of-the-ronin-romance-options"
       },
       {
-        "slug": "my-wood-farm-axe-upgrades",
-        "file": "my-wood-farm-axe-upgrades"
+        "slug": "rise-of-the-ronin-ryoma-sakamoto",
+        "file": "rise-of-the-ronin-ryoma-sakamoto"
       },
       {
-        "slug": "my-wood-farm-fastest-axe",
-        "file": "my-wood-farm-fastest-axe"
-      },
-      {
-        "slug": "my-wood-farm-how-to-get-new-axes",
-        "file": "my-wood-farm-how-to-get-new-axes"
-      },
-      {
-        "slug": "my-wood-farm-rarest-axe",
-        "file": "my-wood-farm-rarest-axe"
+        "slug": "rise-of-the-ronin-voice-actors",
+        "file": "rise-of-the-ronin-voice-actors"
       }
     ],
     "codes": [
       {
-        "slug": "my-wood-farm-codes",
-        "file": "my-wood-farm-codes"
+        "slug": "rise-of-the-ronin-character-codes",
+        "file": "rise-of-the-ronin-character-codes"
+      }
+    ],
+    "combat": [
+      {
+        "slug": "rise-of-the-ronin-best-build",
+        "file": "rise-of-the-ronin-best-build"
+      },
+      {
+        "slug": "rise-of-the-ronin-combat-styles",
+        "file": "rise-of-the-ronin-combat-styles"
+      },
+      {
+        "slug": "rise-of-the-ronin-difficulty-settings",
+        "file": "rise-of-the-ronin-difficulty-settings"
+      },
+      {
+        "slug": "rise-of-the-ronin-katana-styles",
+        "file": "rise-of-the-ronin-katana-styles"
+      },
+      {
+        "slug": "rise-of-the-ronin-xp-farm",
+        "file": "rise-of-the-ronin-xp-farm"
       }
     ],
     "guide": [
       {
-        "slug": "my-wood-farm-beginner-guide",
-        "file": "my-wood-farm-beginner-guide"
+        "slug": "rise-of-the-ronin-guide",
+        "file": "rise-of-the-ronin-guide"
       },
       {
-        "slug": "my-wood-farm-controls",
-        "file": "my-wood-farm-controls"
+        "slug": "rise-of-the-ronin-things-i-wish-i-knew",
+        "file": "rise-of-the-ronin-things-i-wish-i-knew"
       },
       {
-        "slug": "my-wood-farm-guide",
-        "file": "my-wood-farm-guide"
+        "slug": "rise-of-the-ronin-tips-and-tricks",
+        "file": "rise-of-the-ronin-tips-and-tricks"
       },
       {
-        "slug": "my-wood-farm-how-to-play",
-        "file": "my-wood-farm-how-to-play"
+        "slug": "rise-of-the-ronin-trophy-guide",
+        "file": "rise-of-the-ronin-trophy-guide"
       },
       {
-        "slug": "my-wood-farm-noob-to-pro",
-        "file": "my-wood-farm-noob-to-pro"
-      },
-      {
-        "slug": "my-wood-farm-progression-guide",
-        "file": "my-wood-farm-progression-guide"
-      },
-      {
-        "slug": "my-wood-farm-tips-and-tricks",
-        "file": "my-wood-farm-tips-and-tricks"
+        "slug": "rise-of-the-ronin-walkthrough",
+        "file": "rise-of-the-ronin-walkthrough"
       }
     ],
-    "money": [
+    "map": [
       {
-        "slug": "my-wood-farm-best-wood-to-sell",
-        "file": "my-wood-farm-best-wood-to-sell"
+        "slug": "rise-of-the-ronin-edo-map",
+        "file": "rise-of-the-ronin-edo-map"
       },
       {
-        "slug": "my-wood-farm-how-to-make-money-fast",
-        "file": "my-wood-farm-how-to-make-money-fast"
+        "slug": "rise-of-the-ronin-interactive-map",
+        "file": "rise-of-the-ronin-interactive-map"
       },
       {
-        "slug": "my-wood-farm-money-guide",
-        "file": "my-wood-farm-money-guide"
+        "slug": "rise-of-the-ronin-kyoto-map",
+        "file": "rise-of-the-ronin-kyoto-map"
       },
       {
-        "slug": "my-wood-farm-selling-prices",
-        "file": "my-wood-farm-selling-prices"
+        "slug": "rise-of-the-ronin-map",
+        "file": "rise-of-the-ronin-map"
       },
       {
-        "slug": "my-wood-farm-wood-values",
-        "file": "my-wood-farm-wood-values"
+        "slug": "rise-of-the-ronin-yokohama-map",
+        "file": "rise-of-the-ronin-yokohama-map"
       }
     ],
-    "trees": [
+    "platforms": [
       {
-        "slug": "my-wood-farm-giant-tree",
-        "file": "my-wood-farm-giant-tree"
+        "slug": "rise-of-the-ronin-pc",
+        "file": "rise-of-the-ronin-pc"
       },
       {
-        "slug": "my-wood-farm-rare-trees",
-        "file": "my-wood-farm-rare-trees"
+        "slug": "rise-of-the-ronin-ps5",
+        "file": "rise-of-the-ronin-ps5"
       },
       {
-        "slug": "my-wood-farm-tree-durability",
-        "file": "my-wood-farm-tree-durability"
+        "slug": "rise-of-the-ronin-steam-deck",
+        "file": "rise-of-the-ronin-steam-deck"
       },
       {
-        "slug": "my-wood-farm-tree-locations",
-        "file": "my-wood-farm-tree-locations"
+        "slug": "rise-of-the-ronin-system-requirements",
+        "file": "rise-of-the-ronin-system-requirements"
       },
       {
-        "slug": "my-wood-farm-tree-types",
-        "file": "my-wood-farm-tree-types"
-      },
-      {
-        "slug": "my-wood-farm-wood-yields",
-        "file": "my-wood-farm-wood-yields"
+        "slug": "rise-of-the-ronin-xbox-series-x",
+        "file": "rise-of-the-ronin-xbox-series-x"
       }
     ],
-    "updates": [
+    "story": [
       {
-        "slug": "my-wood-farm-latest-update",
-        "file": "my-wood-farm-latest-update"
+        "slug": "rise-of-the-ronin-endings",
+        "file": "rise-of-the-ronin-endings"
       },
       {
-        "slug": "my-wood-farm-new-axes",
-        "file": "my-wood-farm-new-axes"
+        "slug": "rise-of-the-ronin-mission-list",
+        "file": "rise-of-the-ronin-mission-list"
       },
       {
-        "slug": "my-wood-farm-new-trees",
-        "file": "my-wood-farm-new-trees"
+        "slug": "rise-of-the-ronin-pro-or-anti-shogunate",
+        "file": "rise-of-the-ronin-pro-or-anti-shogunate"
       },
       {
-        "slug": "my-wood-farm-update-log",
-        "file": "my-wood-farm-update-log"
+        "slug": "rise-of-the-ronin-story",
+        "file": "rise-of-the-ronin-story"
+      },
+      {
+        "slug": "rise-of-the-ronin-which-faction-to-choose",
+        "file": "rise-of-the-ronin-which-faction-to-choose"
       }
     ],
-    "upgrades": [
+    "weapons": [
       {
-        "slug": "my-wood-farm-best-farm-layout",
-        "file": "my-wood-farm-best-farm-layout"
+        "slug": "rise-of-the-ronin-best-weapons",
+        "file": "rise-of-the-ronin-best-weapons"
       },
       {
-        "slug": "my-wood-farm-best-upgrades",
-        "file": "my-wood-farm-best-upgrades"
+        "slug": "rise-of-the-ronin-legendary-weapons",
+        "file": "rise-of-the-ronin-legendary-weapons"
       },
       {
-        "slug": "my-wood-farm-expansion-costs",
-        "file": "my-wood-farm-expansion-costs"
+        "slug": "rise-of-the-ronin-odachi",
+        "file": "rise-of-the-ronin-odachi"
       },
       {
-        "slug": "my-wood-farm-plot-expansion",
-        "file": "my-wood-farm-plot-expansion"
+        "slug": "rise-of-the-ronin-weapon-types",
+        "file": "rise-of-the-ronin-weapon-types"
       },
       {
-        "slug": "my-wood-farm-production-upgrades",
-        "file": "my-wood-farm-production-upgrades"
-      },
-      {
-        "slug": "my-wood-farm-upgrade-order",
-        "file": "my-wood-farm-upgrade-order"
+        "slug": "rise-of-the-ronin-weapons",
+        "file": "rise-of-the-ronin-weapons"
       }
     ]
   },
   "pt": {
-    "axes": [
+    "characters": [
       {
-        "slug": "my-wood-farm-axe-prices",
-        "file": "my-wood-farm-axe-prices"
+        "slug": "rise-of-the-ronin-character-creation",
+        "file": "rise-of-the-ronin-character-creation"
       },
       {
-        "slug": "my-wood-farm-axe-stats",
-        "file": "my-wood-farm-axe-stats"
+        "slug": "rise-of-the-ronin-matthew-perry",
+        "file": "rise-of-the-ronin-matthew-perry"
       },
       {
-        "slug": "my-wood-farm-axe-tier-list",
-        "file": "my-wood-farm-axe-tier-list"
+        "slug": "rise-of-the-ronin-romance-options",
+        "file": "rise-of-the-ronin-romance-options"
       },
       {
-        "slug": "my-wood-farm-axe-upgrades",
-        "file": "my-wood-farm-axe-upgrades"
+        "slug": "rise-of-the-ronin-ryoma-sakamoto",
+        "file": "rise-of-the-ronin-ryoma-sakamoto"
       },
       {
-        "slug": "my-wood-farm-fastest-axe",
-        "file": "my-wood-farm-fastest-axe"
-      },
-      {
-        "slug": "my-wood-farm-how-to-get-new-axes",
-        "file": "my-wood-farm-how-to-get-new-axes"
-      },
-      {
-        "slug": "my-wood-farm-rarest-axe",
-        "file": "my-wood-farm-rarest-axe"
+        "slug": "rise-of-the-ronin-voice-actors",
+        "file": "rise-of-the-ronin-voice-actors"
       }
     ],
     "codes": [
       {
-        "slug": "my-wood-farm-codes",
-        "file": "my-wood-farm-codes"
+        "slug": "rise-of-the-ronin-character-codes",
+        "file": "rise-of-the-ronin-character-codes"
+      }
+    ],
+    "combat": [
+      {
+        "slug": "rise-of-the-ronin-best-build",
+        "file": "rise-of-the-ronin-best-build"
+      },
+      {
+        "slug": "rise-of-the-ronin-combat-styles",
+        "file": "rise-of-the-ronin-combat-styles"
+      },
+      {
+        "slug": "rise-of-the-ronin-difficulty-settings",
+        "file": "rise-of-the-ronin-difficulty-settings"
+      },
+      {
+        "slug": "rise-of-the-ronin-katana-styles",
+        "file": "rise-of-the-ronin-katana-styles"
+      },
+      {
+        "slug": "rise-of-the-ronin-xp-farm",
+        "file": "rise-of-the-ronin-xp-farm"
       }
     ],
     "guide": [
       {
-        "slug": "my-wood-farm-beginner-guide",
-        "file": "my-wood-farm-beginner-guide"
+        "slug": "rise-of-the-ronin-guide",
+        "file": "rise-of-the-ronin-guide"
       },
       {
-        "slug": "my-wood-farm-controls",
-        "file": "my-wood-farm-controls"
+        "slug": "rise-of-the-ronin-things-i-wish-i-knew",
+        "file": "rise-of-the-ronin-things-i-wish-i-knew"
       },
       {
-        "slug": "my-wood-farm-guide",
-        "file": "my-wood-farm-guide"
+        "slug": "rise-of-the-ronin-tips-and-tricks",
+        "file": "rise-of-the-ronin-tips-and-tricks"
       },
       {
-        "slug": "my-wood-farm-how-to-play",
-        "file": "my-wood-farm-how-to-play"
+        "slug": "rise-of-the-ronin-trophy-guide",
+        "file": "rise-of-the-ronin-trophy-guide"
       },
       {
-        "slug": "my-wood-farm-noob-to-pro",
-        "file": "my-wood-farm-noob-to-pro"
-      },
-      {
-        "slug": "my-wood-farm-progression-guide",
-        "file": "my-wood-farm-progression-guide"
-      },
-      {
-        "slug": "my-wood-farm-tips-and-tricks",
-        "file": "my-wood-farm-tips-and-tricks"
+        "slug": "rise-of-the-ronin-walkthrough",
+        "file": "rise-of-the-ronin-walkthrough"
       }
     ],
-    "money": [
+    "map": [
       {
-        "slug": "my-wood-farm-best-wood-to-sell",
-        "file": "my-wood-farm-best-wood-to-sell"
+        "slug": "rise-of-the-ronin-edo-map",
+        "file": "rise-of-the-ronin-edo-map"
       },
       {
-        "slug": "my-wood-farm-how-to-make-money-fast",
-        "file": "my-wood-farm-how-to-make-money-fast"
+        "slug": "rise-of-the-ronin-interactive-map",
+        "file": "rise-of-the-ronin-interactive-map"
       },
       {
-        "slug": "my-wood-farm-money-guide",
-        "file": "my-wood-farm-money-guide"
+        "slug": "rise-of-the-ronin-kyoto-map",
+        "file": "rise-of-the-ronin-kyoto-map"
       },
       {
-        "slug": "my-wood-farm-selling-prices",
-        "file": "my-wood-farm-selling-prices"
+        "slug": "rise-of-the-ronin-map",
+        "file": "rise-of-the-ronin-map"
       },
       {
-        "slug": "my-wood-farm-wood-values",
-        "file": "my-wood-farm-wood-values"
+        "slug": "rise-of-the-ronin-yokohama-map",
+        "file": "rise-of-the-ronin-yokohama-map"
       }
     ],
-    "trees": [
+    "platforms": [
       {
-        "slug": "my-wood-farm-giant-tree",
-        "file": "my-wood-farm-giant-tree"
+        "slug": "rise-of-the-ronin-pc",
+        "file": "rise-of-the-ronin-pc"
       },
       {
-        "slug": "my-wood-farm-rare-trees",
-        "file": "my-wood-farm-rare-trees"
+        "slug": "rise-of-the-ronin-ps5",
+        "file": "rise-of-the-ronin-ps5"
       },
       {
-        "slug": "my-wood-farm-tree-durability",
-        "file": "my-wood-farm-tree-durability"
+        "slug": "rise-of-the-ronin-steam-deck",
+        "file": "rise-of-the-ronin-steam-deck"
       },
       {
-        "slug": "my-wood-farm-tree-locations",
-        "file": "my-wood-farm-tree-locations"
+        "slug": "rise-of-the-ronin-system-requirements",
+        "file": "rise-of-the-ronin-system-requirements"
       },
       {
-        "slug": "my-wood-farm-tree-types",
-        "file": "my-wood-farm-tree-types"
-      },
-      {
-        "slug": "my-wood-farm-wood-yields",
-        "file": "my-wood-farm-wood-yields"
+        "slug": "rise-of-the-ronin-xbox-series-x",
+        "file": "rise-of-the-ronin-xbox-series-x"
       }
     ],
-    "updates": [
+    "story": [
       {
-        "slug": "my-wood-farm-latest-update",
-        "file": "my-wood-farm-latest-update"
+        "slug": "rise-of-the-ronin-endings",
+        "file": "rise-of-the-ronin-endings"
       },
       {
-        "slug": "my-wood-farm-new-axes",
-        "file": "my-wood-farm-new-axes"
+        "slug": "rise-of-the-ronin-mission-list",
+        "file": "rise-of-the-ronin-mission-list"
       },
       {
-        "slug": "my-wood-farm-new-trees",
-        "file": "my-wood-farm-new-trees"
+        "slug": "rise-of-the-ronin-pro-or-anti-shogunate",
+        "file": "rise-of-the-ronin-pro-or-anti-shogunate"
       },
       {
-        "slug": "my-wood-farm-update-log",
-        "file": "my-wood-farm-update-log"
+        "slug": "rise-of-the-ronin-story",
+        "file": "rise-of-the-ronin-story"
+      },
+      {
+        "slug": "rise-of-the-ronin-which-faction-to-choose",
+        "file": "rise-of-the-ronin-which-faction-to-choose"
       }
     ],
-    "upgrades": [
+    "weapons": [
       {
-        "slug": "my-wood-farm-best-farm-layout",
-        "file": "my-wood-farm-best-farm-layout"
+        "slug": "rise-of-the-ronin-best-weapons",
+        "file": "rise-of-the-ronin-best-weapons"
       },
       {
-        "slug": "my-wood-farm-best-upgrades",
-        "file": "my-wood-farm-best-upgrades"
+        "slug": "rise-of-the-ronin-legendary-weapons",
+        "file": "rise-of-the-ronin-legendary-weapons"
       },
       {
-        "slug": "my-wood-farm-expansion-costs",
-        "file": "my-wood-farm-expansion-costs"
+        "slug": "rise-of-the-ronin-odachi",
+        "file": "rise-of-the-ronin-odachi"
       },
       {
-        "slug": "my-wood-farm-plot-expansion",
-        "file": "my-wood-farm-plot-expansion"
+        "slug": "rise-of-the-ronin-weapon-types",
+        "file": "rise-of-the-ronin-weapon-types"
       },
       {
-        "slug": "my-wood-farm-production-upgrades",
-        "file": "my-wood-farm-production-upgrades"
-      },
-      {
-        "slug": "my-wood-farm-upgrade-order",
-        "file": "my-wood-farm-upgrade-order"
+        "slug": "rise-of-the-ronin-weapons",
+        "file": "rise-of-the-ronin-weapons"
       }
     ]
   }

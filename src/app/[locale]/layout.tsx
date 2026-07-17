@@ -7,7 +7,6 @@ import { buildLanguageAlternates } from '@/lib/i18n-utils'
 import { getNavPreviewData } from '@/lib/nav-preview'
 import type { Language } from '@/lib/content'
 import { Geist, Geist_Mono } from 'next/font/google'
-import Script from 'next/script'
 import ClientBody from '../ClientBody'
 import Analytics from '@/components/Analytics'
 
@@ -37,12 +36,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // 启用静态渲染：必须在调用 next-intl 服务端函数前设置请求 locale
   setRequestLocale(locale);
   const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://www.my-wood-farm.wiki";
+    process.env.NEXT_PUBLIC_SITE_URL || "https://riseoftheroninwiki.wiki";
 
   // 获取 SEO 翻译
   const t = await getTranslations("seo.home");
 
   return {
+    metadataBase: new URL(siteUrl),
     title: t("title"),
     description: t("description"),
     robots: {
@@ -60,7 +60,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "website",
       locale: locale,
       url: locale === "en" ? siteUrl : `${siteUrl}/${locale}`,
-      siteName: "My Wood Farm Wiki",
+      siteName: "Rise of the Ronin Wiki",
       title: t("ogTitle"),
       description: t("ogDescription"),
       images: [
@@ -68,7 +68,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           url: `${siteUrl}/images/hero.webp`,
           width: 1920,
           height: 1080,
-          alt: "My Wood Farm - Idle Woodcutting Simulator",
+          alt: "Rise of the Ronin - Bakumatsu action RPG guide",
         },
       ],
     },
@@ -112,15 +112,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 
 	return (
 		<html lang={locale} className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
-			<head>
-				<meta name="google-adsense-account" content="ca-pub-7733402184034568" />
-				<Script
-					async
-					src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7733402184034568"
-					crossOrigin="anonymous"
-					strategy="lazyOnload"
-				/>
-			</head>
+			<head />
 			<body suppressHydrationWarning className="antialiased">
 				<Analytics />
 				<NextIntlClientProvider messages={messages}>

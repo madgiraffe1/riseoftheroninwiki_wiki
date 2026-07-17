@@ -1,12 +1,12 @@
 {
-  "name": "My Wood Farm Wiki - Codes, Axes & Farming Guide",
-  "short_name": "My Wood Farm",
-  "description": "My Wood Farm Wiki for Roblox covers codes, best axes, upgrade paths, rebirth, tree farming, cash strategies and offline earnings.",
+  "name": "Rise of the Ronin Wiki - Guides, Combat, Weapons & Story Choices",
+  "short_name": "Ronin Wiki",
+  "description": "Rise of the Ronin Wiki with guides for combat styles, weapons, story choices, maps, platforms, and character code sharing.",
   "start_url": "/",
   "display": "standalone",
   "orientation": "any",
-  "theme_color": "#2C9653",
-  "background_color": "#F7F5ED",
+  "theme_color": "#9B241C",
+  "background_color": "#0B0B10",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",

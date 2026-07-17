@@ -40,13 +40,14 @@ export async function DetailPage({
 
   // 内容类型翻译映射（与 navigation.ts 的 NAVIGATION_CONFIG key 完全一致）
   const contentTypeLabels: Record<string, string> = {
-    codes: t("nav.codes"),
     guide: t("nav.guide"),
-    axes: t("nav.axes"),
-    trees: t("nav.trees"),
-    money: t("nav.money"),
-    upgrades: t("nav.upgrades"),
-    updates: t("nav.updates"),
+    combat: t("nav.combat"),
+    weapons: t("nav.weapons"),
+    story: t("nav.story"),
+    characters: t("nav.characters"),
+    map: t("nav.map"),
+    platforms: t("nav.platforms"),
+    codes: t("nav.codes"),
   };
 
   // 提取图片元数据
@@ -202,7 +203,7 @@ export async function DetailPage({
         <div className="border-t border-border pt-10 mt-10 md:pt-12 md:mt-12">
           <Link
             href={`/${contentType}`}
-            className="inline-flex items-center gap-2 rounded-lg bg-blue-500 px-5 py-3 text-sm md:text-base text-white font-semibold transition-colors hover:bg-blue-600"
+            className="inline-flex items-center gap-2 rounded-lg bg-[hsl(var(--nav-theme))] px-5 py-3 text-sm md:text-base text-white font-semibold transition-colors hover:bg-[hsl(var(--nav-theme)/0.9)]"
           >
             <ArrowLeft className="w-4 h-4" />
             {t("common.more")} {contentTypeLabels[contentType] || contentType}

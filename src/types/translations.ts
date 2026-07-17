@@ -152,7 +152,7 @@ export interface Translations {
     title: string
     description: string
     getFreeCodesCTA: string
-    playOnRobloxCTA: string
+    openStoreCTA: string
     stats: Record<string, Stat>
   }
   gameFeature: {

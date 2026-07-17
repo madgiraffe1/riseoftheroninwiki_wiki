@@ -1,11 +1,12 @@
 import {
 	BookOpen,
-	Ticket,
-	Axe,
-	TreePine,
-	Coins,
-	ArrowUpCircle,
-	Sparkles,
+	Swords,
+	Shield,
+	ScrollText,
+	Users,
+	Map,
+	Monitor,
+	Palette,
 	type LucideIcon,
 } from 'lucide-react'
 
@@ -16,15 +17,7 @@ export interface NavigationItem {
 	isContentType: boolean // 是否对应 content/ 目录
 }
 
-// 导航配置（My Wood Farm：7 个内容分类，community 已按规范删除）
-// 顺序：Codes → Guide → Axes → Trees → Money → Upgrades → Updates
 export const NAVIGATION_CONFIG: NavigationItem[] = [
-	{
-		key: 'codes',
-		path: '/codes',
-		icon: Ticket,
-		isContentType: true,
-	},
 	{
 		key: 'guide',
 		path: '/guide',
@@ -32,33 +25,45 @@ export const NAVIGATION_CONFIG: NavigationItem[] = [
 		isContentType: true,
 	},
 	{
-		key: 'axes',
-		path: '/axes',
-		icon: Axe,
+		key: 'combat',
+		path: '/combat',
+		icon: Swords,
 		isContentType: true,
 	},
 	{
-		key: 'trees',
-		path: '/trees',
-		icon: TreePine,
+		key: 'weapons',
+		path: '/weapons',
+		icon: Shield,
 		isContentType: true,
 	},
 	{
-		key: 'money',
-		path: '/money',
-		icon: Coins,
+		key: 'story',
+		path: '/story',
+		icon: ScrollText,
 		isContentType: true,
 	},
 	{
-		key: 'upgrades',
-		path: '/upgrades',
-		icon: ArrowUpCircle,
+		key: 'characters',
+		path: '/characters',
+		icon: Users,
 		isContentType: true,
 	},
 	{
-		key: 'updates',
-		path: '/updates',
-		icon: Sparkles,
+		key: 'map',
+		path: '/map',
+		icon: Map,
+		isContentType: true,
+	},
+	{
+		key: 'platforms',
+		path: '/platforms',
+		icon: Monitor,
+		isContentType: true,
+	},
+	{
+		key: 'codes',
+		path: '/codes',
+		icon: Palette,
 		isContentType: true,
 	},
 ]

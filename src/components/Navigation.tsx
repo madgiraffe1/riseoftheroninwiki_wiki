@@ -95,9 +95,11 @@ export default function Navigation({ navPreviewData }: NavigationProps) {
 						href="/"
 						className="flex items-center space-x-2 hover:opacity-80 transition"
 					>
-						<div className="w-10 h-10 bg-[hsl(var(--nav-theme))] rounded-lg flex items-center justify-center font-bold text-xl">
-							<img src="/images/logo.png" alt="Rise of the Ronin Wiki" className="h-9 w-9 rounded-md object-cover" />
-						</div>
+						<img
+							src="/images/logo.png"
+							alt="Rise of the Ronin Wiki"
+							className="h-10 w-10 rounded-lg object-cover"
+						/>
 						<span className="font-bold text-lg hidden sm:inline">Rise of the Ronin</span>
 						<span className="font-bold text-lg sm:hidden">Ronin</span>
 					</Link>

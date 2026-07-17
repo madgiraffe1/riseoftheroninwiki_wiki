@@ -151,14 +151,16 @@ export default function HomePageClient({
 
       {/* Hero Section */}
       <section className="relative overflow-hidden px-4 pt-24 pb-14 md:pt-32 md:pb-20">
-        <div className="container mx-auto max-w-6xl">
+        <div className="absolute inset-x-4 top-3 z-20 md:top-4">
           <DismissibleStickyBanner
             adKey={getBannerAdKey("banner-320x50")}
             invokeSrc={getBannerInvokeSrc("banner-320x50")}
             sticky={false}
-            className="mb-8"
+            showCloseButton={false}
           />
+        </div>
 
+        <div className="container relative z-10 mx-auto max-w-6xl">
           <div className="scroll-reveal text-center mb-8">
             {/* Badge */}
             <div
@@ -225,6 +227,11 @@ export default function HomePageClient({
         </div>
       </section>
 
+      {/* Native banner after the homepage video */}
+      <div data-ad-position="native-after-video">
+        <NativeBannerAd adKey={process.env.NEXT_PUBLIC_AD_NATIVE_BANNER || ""} />
+      </div>
+
       {/* Tools Grid - 8 Navigation Cards */}
       <section className="bg-white/[0.02] px-4 py-14 md:py-20">
         <div className="container mx-auto max-w-5xl">
@@ -275,9 +282,6 @@ export default function HomePageClient({
           </div>
         </div>
       </section>
-
-      {/* 广告位 2: 首屏内容之后再加载广告 */}
-      <NativeBannerAd adKey={process.env.NEXT_PUBLIC_AD_NATIVE_BANNER || ""} />
 
       {/* 广告位 3: 移动端方形 / 桌面横幅 */}
       <AdBanner
